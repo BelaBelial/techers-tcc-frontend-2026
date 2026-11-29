@@ -30,7 +30,7 @@ export function Profile() {
                 .catch((err) => console.error("Erro ao carregar perfil:", err));
 
             // busccar os artigos daquele user
-            fetch(`https://techers-tcc-2026-bbelial-1.onrender.com/articles/user/${userId}`)
+            fetch(`https://techers-tcc-2026-bbelial-1.onrender.com/users/profile/${username}`)
                 .then((res) => res.json())
                 .then((data) => {
                     if (data.success) {

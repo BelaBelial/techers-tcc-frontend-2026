@@ -1,18 +1,57 @@
-.back-link{
+.article-view-container {
+    max-width: 800px; /* Limita a largura para a leitura não ficar esticada */
+    margin: 40px auto; /* Centraliza a página na tela */
+    padding: 0 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.back-link {
+    display: inline-block;
+    padding: 8px 16px;
     text-decoration: none;
     color: var(--cor-fundo);
     background-color: var(--cor-superficie);
     border-radius: 20px;
-    border: solid 3px var(--cor-primaria);
+    border: solid 2px var(--cor-primaria);
+    font-weight: 500;
+    width: fit-content;
     transition: 0.3s ease-in-out;
 }
 
-.back-link:hover{
-    background-color: black;
+.back-link:hover {
+    background-color: var(--cor-primaria);
+    color: var(--cor-fundo);
 }
 
-hr{
+.full-article {
+    background-color: var(--cor-fundo);
+    border: 2px solid var(--cor-primaria);
+    border-radius: 12px;
+    padding: 40px;
+}
+
+.full-article h1 {
+    font-size: 2.2rem;
+    color: var(--cor-superficie);
+    margin-bottom: 8px;
+}
+
+.article-author {
+    font-style: italic;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.article-content {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: var(--cor-superficie);
+}
+
+hr {
     border: none;
     border-top: 1px solid var(--cor-primaria);
-    height: 1px;
+    margin: 20px 0;
 }
