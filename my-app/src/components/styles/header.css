@@ -1,5 +1,5 @@
 *{
-    padding: 20px;
+    padding: 0;
     margin: 0;
 }
 
@@ -9,18 +9,26 @@
     width: 100%;
     background-color: black;
     display: flex;
-    padding: 18px 36px;
+    padding: 0 36px;
     justify-content: space-between;
     align-items: center;
     border-bottom: 2.5px solid var(--cor-primaria);
     border-top: 1.5px solid var(--cor-primaria);
 }
+.brand {
+    flex: 1; /* ocupando o mesmo espaco que a nav */
+    display: flex;
+    justify-content: flex-start;
+    margin: 0;
+}
 
 .nav{
+    flex: 1;
     display: flex;
     height: inherit;
-    width: 340px;
-    justify-content: space-between;
+    /* width: 340px;  */
+    justify-content: flex-end;
+    gap: 24px;
     align-items: center;
     color: var(--cor-texto-w);
 }
