@@ -2,10 +2,14 @@
 import "./styles/home.css";
 import { ArticleCard } from '../components/art-card';
 import { useState, useEffect } from 'react';
+import { useSearchParams } from "react-router-dom";
 
 export function Home(){
     const [articles, setArticles] = useState([]);
     const [isLoading, setIsLoading] = useState(true);
+    const [searchParams] = useSearchParams();
+
+    const searchTerm = searchParams.get("search") || "";
 
     useEffect(() => {
         fetch('https://techers-tcc-2026-bbelial-1.onrender.com/articles/home')
@@ -20,13 +24,22 @@ export function Home(){
             .finally(() => setIsLoading(false));
     }, []);
 
+    //filtrando os artigos em tempo real
+    const filteredArticles = articles.filter((art) => {
+        const term = searchTerm.toLowerCase();
+        return (
+            art.titulo?.toLowerCase().includes(term) ||
+            art.autor?.toLowerCase().includes(term)
+        );
+    });
+
     return (
         <div className="home-page">
             <div className="feed-container" style={{padding: "20px"}}>
                 {isLoading ? (
                     <p>Loading articles...</p>
-                ) : articles.length > 0 ? (
-                    articles.map((art) => (
+                ) : filteredArticles.length > 0 ? (
+                    filteredArticles.map((art) => (
                         <ArticleCard 
                             key={art.id}
                             id={art.id}
@@ -34,6 +47,8 @@ export function Home(){
                             author={art.autor}
                         />
                     ))
+                ) : searchTerm ? (
+                    <p>No articles found matching "{searchTerm}"</p>
                 ) : (
                     <p>No articles published yet.</p>
                 )}
