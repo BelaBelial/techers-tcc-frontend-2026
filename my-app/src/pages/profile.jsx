@@ -58,7 +58,7 @@ export function Profile() {
         <div className="profile-container">
             <div className="profile-header">
                 <div className="profile-avatar">
-                    <span>👤</span>
+                    <span>•ᴗ•</span>
                 </div>
                 <div className="profile-info">
                     {/* Exibe o username real que veio do banco */}
