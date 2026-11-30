@@ -40,7 +40,7 @@ export function ArticleView() {
 
     return (
         <div className="article-view-container">
-            <Link to="/" className="back-link">← Back to Home</Link>
+            <Link to="/" className="back-link">← Back to Home 𔓘</Link>
             
             <article className="full-article">
                 <h1>{article.titulo}</h1>

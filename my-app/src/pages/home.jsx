@@ -48,12 +48,12 @@ export function Home(){
                         />
                     ))
                 ) : searchTerm ? (
-                    <p>No articles found matching "{searchTerm}"</p>
+                    <p>⌯⌲ No articles found matching "{searchTerm}"</p>
                 ) : (
-                    <p>No articles published yet.</p>
+                    <p>⌯⌲ No articles published yet.</p>
                 )}
             </div>
-            <h3>Upload an article!</h3>
+            <h3>────୨ৎ Upload an Article! ୨ৎ────</h3>
         </div>
     );
 }

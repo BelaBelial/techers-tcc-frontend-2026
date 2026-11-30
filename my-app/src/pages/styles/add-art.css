@@ -96,11 +96,11 @@
 
 .cancel-btn:hover {
     background-color: #f3f4f6;
-    color: #1f2937;
+    color: var(--cor-primaria);
 }
 
 .publish-btn {
-    padding: 22px 44px;
+    padding: 28px 50px;
     background-color: var(--cor-primaria);
     color: #ffffff;
     border: none;

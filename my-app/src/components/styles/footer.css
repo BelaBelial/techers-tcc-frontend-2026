@@ -1,7 +1,7 @@
 .footer{
-    height: 40px;
+    height: 60px;
     width: 100%;
-    font-size: 9px;
+    font-size: 15px;
     color: var(--cor-fundo);
     background-color: var(--cor-secundaria);
     display: flex;

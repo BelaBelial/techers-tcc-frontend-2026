@@ -39,6 +39,7 @@
 }
 
 .go-to-art{
+    font-size: 1.3rem;
     font-family: var(--main-font);
     font-weight: 500;
     height: 65px;
@@ -47,10 +48,12 @@
     border-radius: 20px;
     width: 100%;
     bottom: 0;
-    transition: background-color 0.2s;
+    transition: 0.5s;
+    box-shadow: 0px 0px 3px 6px rgba(255, 0, 0, 0.16);
 }
 .go-to-art:hover {
     background-color: var(--cor-primaria-hover);
+    color: white;
 }
 
 .card-aut{

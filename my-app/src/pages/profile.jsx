@@ -62,7 +62,7 @@ export function Profile() {
                 </div>
                 <div className="profile-info">
                     {/* Exibe o username real que veio do banco */}
-                    <h2>{user ? user.username : "Usuário"}</h2>
+                    <h2><p className='welcome'>𝐖𝐄𝐋𝐂𝐎𝐌𝐄</p>⁺₊✧ {user ? user.username : "Usuário"} ✧₊⁺</h2>
                     <p className="profile-password">ID: {user ? user.id : "---"}</p>
                 </div>
             </div>
@@ -93,9 +93,7 @@ export function Profile() {
                 )}
             </div>
 
-            <button onClick={handleLogout} className="logout-btn">
-                Logout
-            </button>
+            <button onClick={handleLogout} className="logout-btn">Logout➠</button>
         </div>
     );
 }

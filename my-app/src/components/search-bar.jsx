@@ -39,7 +39,7 @@ export function SearchBar(){
             <input
                 className="box"
                 type="text" 
-                placeholder="Search For Topic"
+                placeholder="Search For Topic 𖹭"
                 value={termo}
                 onChange={handleChange}
             />

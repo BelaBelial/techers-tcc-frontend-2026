@@ -64,13 +64,13 @@ export function AddArticle() {
         <div className="add-article-container">
             <div className="editor-card">
                 <div className="editor-header">
-                    <h1>Write New Article</h1>
+                    <h1>𓏸𓈒 𓂃 Write New Article 𓂃 𓈒𓏸</h1>
                     <p>Share your knowledge with the metal community.</p>
                 </div>
 
                 <form className="article-form" onSubmit={handlePub}>
                     <div className="input-group">
-                        <label htmlFor="title">Article Title</label>
+                        <label htmlFor="title">𑣲⋆ Article Title</label>
                         <input
                             type="text"
                             id="title"
@@ -84,7 +84,7 @@ export function AddArticle() {
                     </div>
 
                     <div className="input-group">
-                        <label htmlFor="content">Content</label>
+                        <label htmlFor="content">𑣲⋆ Content</label>
                         <textarea
                             id="content"
                             name="content"
@@ -99,10 +99,10 @@ export function AddArticle() {
 
                     <div className="form-actions">
                         <Link to="/" className="cancel-btn">
-                            Cancel
+                            Cancel🗙
                         </Link>
                         <button type="submit" className="publish-btn" disabled={isLoading}>
-                            Publish Article
+                            Publish Article✮⋆˙
                         </button>
                     </div>
                 </form>

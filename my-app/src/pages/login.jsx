@@ -47,7 +47,7 @@ export function Login(){
     return (
         <div className="login-page">
             <div className="form-container">
-                <h1>Log In To Your Account</h1>
+                <h1>Log In To Your Account ༝༚༝༚</h1>
                 <form action="" className="form" onSubmit={handleLogin}>
                     <div className="data-container">
                         <label htmlFor="username">Username</label>
@@ -80,7 +80,7 @@ export function Login(){
                         <Link to="/register">Sign Up</Link>
                     </div>
                     <button type="submit" className="sub-but" value="Log In" disabled={isLoading}>
-                        {isLoading ? 'Logging in...' : 'Log In'}
+                        ⁺‧₊˚ ཐི⋆ {isLoading ? 'Logging in...' : 'Log In'} ⋆ཋྀ ˚₊‧⁺
                     </button>
                 </form>
             </div>

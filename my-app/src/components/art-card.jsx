@@ -16,7 +16,7 @@ export function ArticleCard ({id, title, author}) {
             <Card.Body className='card-body'>
                 <Card.Title>{title}</Card.Title>
                 <div className="bottom">
-                    <Button className="go-to-art" onClick={ReadArticle}>Read Article</Button>
+                    <Button className="go-to-art" onClick={ReadArticle}>⋆♱ Read Article ♱⋆</Button>
                     <span className='card-aut'>
                         By: {author || "Unknown Author"}
                     </span>
