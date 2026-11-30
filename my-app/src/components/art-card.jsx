@@ -15,10 +15,12 @@ export function ArticleCard ({id, title, author}) {
         <Card style={{ width: '18rem' }} className='card-container'>
             <Card.Body className='card-body'>
                 <Card.Title>{title}</Card.Title>
-                <Button className="go-to-art" onClick={ReadArticle}>Read Article</Button>
-                <span className='card-aut'>
-                    By: {author || "Unknown Author"}
-                </span>
+                <div className="bottom">
+                    <Button className="go-to-art" onClick={ReadArticle}>Read Article</Button>
+                    <span className='card-aut'>
+                        By: {author || "Unknown Author"}
+                    </span>
+                </div>
             </Card.Body>
         </Card>
     );
