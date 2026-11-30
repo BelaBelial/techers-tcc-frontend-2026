@@ -20,7 +20,7 @@ export function Profile() {
             const userId = parsedUser.id; // pega o id para colocar no perfil la
 
             // byscando dados doo perfil
-            fetch(`https://techers-tcc-2026-bbelial-1.onrender.com/profile/${username}`)
+            fetch(`https://techers-tcc-2026-bbelial-1.onrender.com/users/profile/${username}`)
                 .then((res) => res.json())
                 .then((data) => {
                     if (data.success) {
@@ -30,15 +30,15 @@ export function Profile() {
                 .catch((err) => console.error("Erro ao carregar perfil:", err));
 
             // busccar os artigos daquele user
-            fetch(`https://techers-tcc-2026-bbelial-1.onrender.com/users/profile/${username}`)
-                .then((res) => res.json())
-                .then((data) => {
-                    if (data.success) {
-                        setUserArticles(data.articles); // Atualiza com os artigos reais do banco!
-                    }
-                })
-                .catch((err) => console.error("Erro ao carregar artigos:", err))
-                .finally(() => setIsLoading(false));
+            fetch(`https://techers-tcc-2026-bbelial-1.onrender.com/articles/user/${userId}`)
+            .then((res) => res.json())
+            .then((data) => {
+                if (data && data.success) {
+                    setUserArticles(data.articles);
+                }
+            })
+            .catch((err) => console.error("Erro ao carregar artigos:", err))
+            .finally(() => setIsLoading(false));
         }
         else {
             setIsLoading(false);

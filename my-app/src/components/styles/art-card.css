@@ -1,10 +1,18 @@
 .card-container{
     border: 1px solid var(--cor-primaria);
+    height: 360px;
+    max-height: 500px;
     border-radius: 12px;
     box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
     transition: transform 0.2s ease, box-shadow 0.2s ease;
     overflow: hidden;
-    padding-top: 0;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    flex: 1;
+    max-width: 340px;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
     background-color: var(--cor-fundo);
 }
 
@@ -17,11 +25,15 @@
     font-family: var(--tit-font);
     color: black;
     font-size: 30px;
+    height: 200px;
 }
 
 .card-body{
+    max-width: 340px;
+    height: inherit;
     padding: 20px;
     display: flex;
+    flex: 1;
     flex-direction: column;
     justify-content: left;
 }
@@ -29,17 +41,20 @@
 .go-to-art{
     font-family: var(--main-font);
     font-weight: 500;
+    height: 65px;
     background-color: var(--cor-primaria);
     border: none;
     border-radius: 20px;
     width: 100%;
+    bottom: 0;
     transition: background-color 0.2s;
 }
 .go-to-art:hover {
-  background-color: var(--cor-primaria-hover);
+    background-color: var(--cor-primaria-hover);
 }
 
 .card-aut{
+    margin-top: 10px;
     font-size: 0.85rem;
     color: #718096;
     font-style: italic;

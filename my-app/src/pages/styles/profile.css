@@ -1,8 +1,10 @@
+
 .profile-container {
-    max-width: 900px;
+    max-width: 1210px;
     margin: 40px auto;
-    padding: 0 20px;
-    min-height: 70vh;
+    padding: 50px;
+    min-height: 90vh;
+    gap: 40px;
 }
 
 .profile-header {
@@ -10,22 +12,22 @@
     align-items: center;
     gap: 24px;
     background-color: #ffffff;
-    padding: 32px;
+    padding: 55px;
     border-radius: 12px;
     border: solid 1px var(--cor-primaria);
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
 }
 
 .profile-avatar {
-    width: 90px;
-    height: 90px;
+    width: 70px;
+    height: 70px;
     background-color: rgb(251, 221, 221);
     color: var(--cor-primaria);
     border-radius: 50%;
     display: flex;
     align-items: center;
     justify-content: center;
-    font-size: 2.5rem;
+    font-size: 2rem;
     flex-shrink: 0; /*pro circulo nao amassar qnd a tela for menor*/
 }
 
@@ -47,7 +49,7 @@
     height: 1px;
     padding: 0;
     background-color: var(--cor-secundaria);
-    margin: 30px 0;
+    margin: 50px 0;
 }
 
 .user-articles-section h3 {
@@ -99,13 +101,14 @@
     text-decoration: none;
     font: var(--main-font);
     color: var(--cor-primaria);
-    font-weight: 500;
+    font-weight: 700;
     border: solid 3px var(--cor-primaria);
     border-radius: 20px;
     background-color: var(--cor-superficie);
-    width: 80px;
-    padding: 15px;
+    width: 110px;
+    padding: 30px 30px;
     transition: ease-in-out 0.3s;
+    box-shadow: 0px 0px 9px 5px rgba(0, 0, 0, 0.5);
     margin-top: 30px;
 }
 
