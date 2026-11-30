@@ -1,8 +1,9 @@
 .add-article-container {
-    max-width: 800px;
+    max-width: 1200px;
     margin: 40px auto;
+    margin-bottom: 50px;
     padding: 0 20px;
-    min-height: 75vh;
+    min-height: 90vh;
 }
 
 .editor-card {
@@ -61,6 +62,7 @@
     color: #1f2937;
     outline: none;
     transition: border-color 0.2s, box-shadow 0.2s;
+    font-weight: 500;
 }
 
 .article-input:focus,

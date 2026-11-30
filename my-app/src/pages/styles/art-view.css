@@ -46,6 +46,7 @@
 }
 
 .article-content {
+    font-weight: 600;
     font-size: 1.1rem;
     line-height: 1.8;
     color: var(--cor-superficie);
