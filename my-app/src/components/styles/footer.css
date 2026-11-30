@@ -1,15 +1,28 @@
-.footer{
-    height: 60px;
+.footer {
+    min-height: 60px; /* Trocamos height fixa por min-height */
     width: 100%;
+    padding: 10px 16px; /* Dá respiro nas laterais para não encostar na borda */
     font-size: 15px;
     color: var(--cor-fundo);
     background-color: var(--cor-secundaria);
     display: flex;
     align-items: center;
     justify-content: center;
+    text-align: center; /* Centraliza caso o texto quebre em 2 linhas */
     border-top: solid 2px var(--cor-primaria);
     border-bottom: solid 1.5px var(--cor-primaria);
     position: fixed;
     bottom: 0;
+    left: 0;
     margin: 0;
+    box-sizing: border-box;
+    z-index: 100;
+}
+
+@media (max-width: 768px) {
+    .footer {
+        font-size: 12px; /* Diminui um pouco a letra no celular para caber numa linha só */
+        min-height: 50px;
+        padding: 8px 12px;
+    }
 }

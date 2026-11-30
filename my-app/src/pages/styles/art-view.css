@@ -57,3 +57,18 @@ hr {
     border-top: 1px solid var(--cor-primaria);
     margin: 20px 0;
 }
+
+@media (max-width: 768px) {
+    .full-article {
+        padding: 20px;
+    }
+
+    .full-article h1 {
+        font-size: 1.6rem;
+    }
+
+    .profile-header {
+        flex-direction: column;
+        text-align: center;
+    }
+}

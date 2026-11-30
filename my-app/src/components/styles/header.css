@@ -54,3 +54,26 @@
     display: inline-block; 
     transform: skewX(15deg);
 }
+
+@media (max-width: 768px) {
+    .main-header {
+        flex-direction: column;
+        gap: 12px;
+        padding: 15px;
+        height: auto; /* Permite o header crescer no celular */
+    }
+
+    .brand {
+        width: 100%;
+        justify-content: center;
+    }
+
+    /* Ajustado para .nav em vez de .nav-links */
+    .nav {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 16px;
+        height: auto;
+    }
+}

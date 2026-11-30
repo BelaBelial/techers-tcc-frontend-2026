@@ -6,7 +6,7 @@
     box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
     transition: transform 0.2s ease, box-shadow 0.2s ease;
     overflow: hidden;
-    flex: 1;
+    flex-shrink: 0;
     width: 340px; /* Mantém a largura ideal */
     max-width: 100%;
     display: flex;
@@ -62,4 +62,21 @@
     color: #718096;
     font-style: italic;
     text-align: left;
+}
+
+@media (max-width: 768px) {
+    .cards-grid {
+        grid-template-columns: 1fr; /* Força 1 card por linha no celular */
+    }
+
+    .card-container {
+        width: 100%;
+        min-height: auto;
+        max-width: 100%;
+    }
+
+    .go-to-art {
+        font-size: 1rem;
+        min-height: auto;
+    }
 }
